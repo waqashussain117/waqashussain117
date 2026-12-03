@@ -2,11 +2,14 @@
 
 > Building open-source 3D geological modeling software through advanced meshing algorithms, Python development, and computational geometry.
 
+🌐 **Portfolio & CV:** [waqas-cv.vercel.app](https://waqas-cv.vercel.app)
+
 I develop computational tools for 3D geological modeling and subsurface visualization, with core expertise in mesh generation, watertight mesh algorithms, and seismic 3D modeling. My work focuses on creating robust Python libraries and C++ wrappers that make advanced geological modeling accessible to researchers and industry professionals.
 
 ---
 ## 📫 Let's Connect
 
+[![Website](https://img.shields.io/badge/Website-waqas--cv.vercel.app-0d9488?style=for-the-badge&logo=vercel&logoColor=white)](https://waqas-cv.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waqas-hussain-b73a60152/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waqashussain117)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waqas.hussain117@gmail.com)
